@@ -2,7 +2,7 @@
 <html>
 <head>
     <title>Workshop #HTML - FORM </title>
-    <link rel="styelsheet" href="../../public/assets/mystyle.css">
+    <link rel="styelsheet" href="/assets/mystyle.css">
 </head>
 <body>
     <h1>Workshop #HTML - FORM</h1>
@@ -52,3 +52,9 @@
 
 
 </html>
+<style>
+    h1 {
+    color: #b700ff;
+}
+
+</style>
