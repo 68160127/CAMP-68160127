@@ -1,22 +1,54 @@
 <!DOCTYPE html>
 <html>
 <head>
-    <title>My Profile </title>
+    <title>Workshop #HTML - FORM </title>
+    <link rel="styelsheet" href="../../public/assets/mystyle.css">
 </head>
 <body>
-    <h1>My Profile</h1>
+    <h1>Workshop #HTML - FORM</h1>
 </body>
 <body>
-    <B>Panadda Sompunga</B>
+    <form>
+
+<table>
+
+<tr>
+    <td>ชื่อ</td>
+    <td><input type="text" name="firstname"></td>
+</tr>
+<tr>
+    <td>นามสกุล</td>
+    <td><input type="text" name="lastname"></td>
+</tr>
+<tr>
+   <td><label for="booking-date">วัน/เดือน/ปีเกิด</label></td>
+   <td><input type="date" id="booking-date" name="booking-date" value="mm/dd/yyyy" min="2026-01-01" max="2026-12-31"></td>
+
+</tr>
+<tr>
+    <td>อายุ</td>
+    <td><input type="text" name="yearold"></td>
+</tr>
+<tr>
+    <td>เพศ</td>
+    <td><input type="radio" id="radio-m" value= "m">
+        <label><input for="radio-m">ชาย</></label>
+        <input type="radio" id="radio-f" value= "f">
+        <label><input for="radio-f">หญิง</></label>
+    </td>
+</tr>
+<tr>
+    <td>รูป</td>
+    <td><input type="text" name="firstname"></td>
+</tr>
+<tr>
+    <td>ที่อยู่</td>
+    <td><input type="text" name="firstname"></td>
+</tr>
 </body>
 
-{{-- <dl>
-<dt>Coffee</dt>
-<dd>- black hot drink</dd>
-<dt>Milk</dt>
-<dd>- white cold drink</dd>
-</dl> --}}
+</form>
 
-<a href="https://ichef.bbci.co.uk/news/1024/cpsprodpb/F1F2/production/_118283916_b19c5a1f-162b-410b-8169-f58f0d153752.jpg.webp" target="_blank"> คลิกผม</a>
+
 
 </html>
