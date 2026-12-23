@@ -22,7 +22,7 @@
 </tr>
 <tr>
    <td><label for="booking-date">วัน/เดือน/ปีเกิด</label></td>
-   <td><input type="date" id="booking-date" name="booking-date" value="mm/dd/yyyy" min="2026-01-01" max="2026-12-31"></td>
+   <td><input type="date" id="booking-date" name="booking-date" value="dd/mm/yyyy" min="2026-01-01" max="2026-12-31"></td>
 
 </tr>
 <tr>
@@ -31,10 +31,12 @@
 </tr>
 <tr>
     <td>เพศ</td>
-    <td><input type="radio" id="radio-m" value= "m">
-        <label><input for="radio-m">ชาย</></label>
-        <input type="radio" id="radio-f" value= "f">
-        <label><input for="radio-f">หญิง</></label>
+    <td>
+        <input type="radio" id="radio-m" name="gender" value="m">
+        <label for="radio-m">ชาย</label>
+
+        <input type="radio" id="radio-f" name="gender" value="f">
+        <label for="radio-f">หญิง</label>
     </td>
 </tr>
 <tr>
@@ -48,6 +50,7 @@
 </body>
 
 </form>
+
 
 
 
