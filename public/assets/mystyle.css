@@ -1,72 +1,130 @@
-@import url('https://fonts.googleapis.com/css2?family=Sarabun:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800&display=swap');
-body{
-    font-family: "Sarabun", sans-serif;
-}
-h1 {
-    color: #b700ff;
-}
 
-.col {
-    font-weight:700 ;
-}
+@import url('https://fonts.googleapis.com/css2?family=Sarabun:wght@300;400;500;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Titan+One&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Black+Han+Sans&family=Press+Start+2P&family=Titan+One&display=swap');
+/* พื้นหลัง */
 
 
-/* พื้นหลังเว็บไซต์ */
 body {
+    font-family: "Sarabun", sans-serif;
     margin: 0;
     min-height: 100vh;
-    background-color: #94A9DF;
+
+    /* พื้นหลังไล่สีพร้อมดวงดาว */
+    background-color: #dceaff;
+    background-image: url("https://i.pinimg.com/736x/c7/83/9a/c7839aec1dc32f5b1c9c905e8dda0a5d.jpg");
+
+    
+    
+    background-attachment: fixed;
 
     display: flex;
     justify-content: center;
     align-items: center;
+
 }
 
-/* กล่องสีขาวตรงกลาง */
+
+/* กล่องฟอร์ม */
 .container {
     background-color: white;
-    width: 600px;
-    padding: 30px 50px 45px;
+    width: 550px;
+    box-sizing: border-box;
+    padding: 30px 42px 40px;
+    border-radius: 16px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
 }
 
 /* หัวข้อ */
 h1 {
+    font-family: 'Black Han Sans', sans-serif;
+    color: #41465e;
     text-align: center;
-    font-size: 40px;
+    font-size: 27px;
     margin-top: 0;
+    margin-bottom: 25px;
+}
+
+/* ฟอร์ม */
+form {
+    width: 100%;
 }
 
 /* ตาราง */
 table {
-    margin: auto;
-    border-spacing: 5px;
+    width: 100%;
+    border-spacing: 0 12px;
 }
 
 td {
-    font-size: 20px;
+    font-size: 16px;
+    vertical-align: middle;
+}
+
+td:first-child {
+    width: 34%;
+    font-weight: 600;
+    color: #424b5c;
 }
 
 /* ช่องกรอกข้อมูล */
 input[type="text"],
-input[type="number"] {
-    width: 205px;
-    height: 25px;
+input[type="number"],
+input[type="date"],
+textarea,
+select {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 9px 11px;
+    border: 1px solid #dddddd;
+    border-radius: 6px;
+    font-family: inherit;
+    font-size: 15px;
 }
 
 textarea {
-    width: 260px;
     height: 115px;
+    resize: vertical;
+}
+
+/* Checkbox */
+form p {
+    font-size: 15px;
+    margin-top: 12px;
+    color: #424b5c;
+    font-weight: 500;
 }
 
 /* ปุ่ม */
 .buttons {
     display: flex;
     justify-content: space-between;
-    margin-top: 45px;
+    margin-top: 18px;
 }
 
 button {
-    font-size: 18px;
-    padding: 3px 12px;
+    width: 150px;
+    padding: 10px;
+    border: none;
+    border-radius: 6px;
+    font-family: inherit;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+/* ปุ่ม Reset */
+button[type="reset"] {
+    background-color: #e5eaf0;
+    color: #526071;
+}
+
+/* ปุ่ม Submit */
+button[type="submit"] {
+    background-color: #658fbd;
+    color: white;
+}
+
+button:hover {
+    opacity: 0.85;
 }
 
